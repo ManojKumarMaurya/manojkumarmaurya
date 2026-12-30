@@ -25,9 +25,16 @@ I design and operate secure, highly available, cloud-native platforms. With 14+ 
 
 ## Experience
 
-- 14+ years in DevOps and cloud engineering
-- Senior DevOps Engineer Specialist at Nasdaq since April 2024
-- Enterprise CI/CD, infrastructure automation, disaster recovery, monitoring, and FinTech compliance
+- **DevOps Engineer Specialist — Nasdaq AxiomSL** | Apr 2024–Present | Mumbai, India (Hybrid)
+- **Principal DevOps Engineer — Rebel Foods** | Apr 2018–Apr 2024 | Mumbai, India (Hybrid)
+- **DevOps Engineer — Rebel Foods** | Oct 2016–Apr 2018 | Mumbai, India (On-site)
+- **NOC Engineer — FAASO'S** | Jan 2016–Sep 2016 | Mumbai, India (On-site)
+- **System Administrator** | Apr 2015–Oct 2015
+- **Linux Administrator — Experis IT PVT LTD** | Jun 2015–Sep 2015 | Bidhannagar, West Bengal
+- **Unix Support Engineer** | Oct 2011–Apr 2015
+- **Technical Support Engineer — Sysman Technologies** | Oct 2011–May 2015 | Andheri East, Mumbai
+- **System Support Engineer** | Mar 2011–Oct 2011
+- **Desktop Support — Global Innov Source** | Mar 2011–Sep 2011 | Vikhroli West, Mumbai
 
 ## Certifications
 
