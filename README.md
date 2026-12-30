@@ -2,7 +2,7 @@
 
 **Senior Cloud & DevOps Engineer** | AWS | Terraform | Kubernetes | CI/CD | Automation
 
-I design and operate secure, highly available, cloud-native platforms. With 10+ years of experience, I focus on Infrastructure as Code, multi-account AWS architectures, release automation, and continuous improvement.
+I design and operate secure, highly available, cloud-native platforms. With 14+ years of experience, I focus on Infrastructure as Code, multi-account AWS architectures, release automation, and continuous improvement.
 
 ## About
 
@@ -25,8 +25,8 @@ I design and operate secure, highly available, cloud-native platforms. With 10+ 
 
 ## Experience
 
-- 10+ years in DevOps and cloud engineering
-- Senior DevOps Engineer Specialist at Experis IT Pvt Ltd since April 2024
+- 14+ years in DevOps and cloud engineering
+- Senior DevOps Engineer Specialist at Nasdaq since April 2024
 - Enterprise CI/CD, infrastructure automation, disaster recovery, monitoring, and FinTech compliance
 
 ## Certifications
