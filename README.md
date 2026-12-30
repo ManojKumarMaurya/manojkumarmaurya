@@ -1,17 +1,37 @@
-# Manoj Kumar Maurya
+# Manoj Maurya
 
-**Senior Cloud & DevOps Engineer** | AWS | Terraform | Kubernetes | CI/CD | Automation
+**DevOps Architect / Senior DevOps Engineer Specialist**  
+[Adenza / AxiomSL / Nasdaq](https://www.linkedin.com/in/manojmauryak) · Mumbai, India
 
-I design and operate secure, highly available, cloud-native platforms. With 14+ years of experience, I focus on Infrastructure as Code, multi-account AWS architectures, release automation, and continuous improvement.
+[LinkedIn](https://www.linkedin.com/in/manojmauryak) · [Email](mailto:mauryamanojkumar52@gmail.com) · [GitHub](https://github.com/ManojKumarMaurya) · [Resume](RESUME.md)
 
-## About
+DevOps engineering professional with **10+ years** of experience, progressing from Linux support and systems engineering to Principal DevOps and architect-level responsibilities. I design secure, highly available AWS platforms using multi-account and multi-region architecture, Terraform, enterprise CI/CD, containers, and strong FinTech controls.
 
-- Multi-account and multi-region AWS architecture
-- Infrastructure as Code with Terraform and CloudFormation
-- Kubernetes, Docker, ECS, and EKS
-- Jenkins, GitHub Actions, and GitLab CI/CD
-- Prometheus, Grafana, ELK, and AWS CloudWatch
-- DevSecOps, IAM hardening, and secrets management
+## Core Expertise
+
+- AWS multi-account/multi-region architecture, HA/DR, ECS, EKS, Lambda, API Gateway, S3, RDS, CloudFront, WAF
+- Terraform, CloudFormation, Ansible, Python, Bash
+- Jenkins, GitHub Actions, GitLab CI/CD
+- Docker, Kubernetes, Amazon ECR
+- IAM least privilege, secrets management, encryption, network controls, WAF, security scanning, compliance automation
+- CloudWatch, Prometheus, Grafana, ELK, Datadog
+- Linux, networking, incident management, RCA, reliability, cost optimization
+
+## Professional Experience
+
+- **Senior DevOps Engineer Specialist — Adenza / AxiomSL / Nasdaq** | Apr 2024–Present
+- **Principal DevOps Engineer — Rebel Foods** | May 2018–Apr 2024
+- **DevOps / Automation Engineer — Rebel Foods (formerly Faasos)** | Apr 2016–Apr 2018
+- **System Administrator / Linux Engineer — Expreis IT Pvt Ltd** | Apr 2015–Oct 2015
+- **Linux / Unix Support Engineer — Sysman Technologies** | Oct 2011–Apr 2015
+- **System Support Engineer — Global Innov Source Solution Pvt Ltd** | Mar 2011–Oct 2011
+
+## Certifications
+
+- HashiCorp Certified: Terraform Associate
+- AWS Certified Solutions Architect – Associate
+- Red Hat Certified Engineer (RHCE)
+- Microsoft Certified Solutions Associate (MCSA)
 
 ## Tech Stack
 
@@ -23,29 +43,3 @@ I design and operate secure, highly available, cloud-native platforms. With 14+ 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=Ansible&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Bash-293137?style=for-the-badge&logo=ShelScript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Nodejs&logoColor=white)
-
-
-## Experience
-
-- **DevOps Engineer Specialist — Nasdaq AxiomSL** | Apr 2024–Present | Mumbai, India (Hybrid)
-- **Principal DevOps Engineer — Rebel Foods** | Apr 2018–Apr 2024 | Mumbai, India (Hybrid)
-- **DevOps Engineer — Rebel Foods** | Oct 2016–Apr 2018 | Mumbai, India (On-site)
-- **NOC Engineer — FAASO'S** | Jan 2016–Sep 2016 | Mumbai, India (On-site)
-- **Linux Administrator — Experis IT PVT LTD**  Apr  2015 - OCT  2015 | Noida 
-- **Technical Support Engineer — Sysman Technologies** | Oct 2011–May 2015 | Andheri East, Mumbai
-- **System Support Engineer** | Mar 2011–Oct 2011
-- **Desktop Support — Global Innov Source** | Mar 2011–Sep 2011 | Vikhroli West, Mumbai
-
-## Certifications
-
-- HashiCorp Certified: Terraform Associate
-- AWS Certified Solutions Architect – Associate
-- Red Hat Certified Engineer (RHCE)
-- Microsoft Certified Solutions Associate (MCSA)
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manojmauryak)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ManojKumarMaurya)
