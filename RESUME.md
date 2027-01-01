@@ -1,12 +1,10 @@
 # Manoj Maurya
 
-**DevOps Architect / Senior DevOps Engineer Specialist**
-
-[mauryamanojkumar52@gmail.com](mailto:mauryamanojkumar52@gmail.com) · +91 7039756989 · [LinkedIn](https://www.linkedin.com/in/manojmauryak) · [GitHub](https://github.com/ManojKumarMaurya)
+[mauryamanojkumar52@gmail.com](mailto:mauryamanojkumar52@gmail.com) +91 7039756989  [LinkedIn](https://www.linkedin.com/in/manojmauryak)  [GitHub](https://github.com/ManojKumarMaurya)
 
 ## Professional Summary
 
-DevOps engineering professional with 10+ years of experience progressing from system support and Linux engineering to DevOps, Principal DevOps, and architect-level responsibilities. Experienced in designing, securing, and operating highly available AWS platforms using multi-account and multi-region architecture, reusable Terraform infrastructure as code, enterprise CI/CD, containers, observability, and FinTech operational controls.
+DevOps engineering professional with 12+ years of experience progressing from system support and Linux engineering to DevOps, Principal DevOps, and architect-level responsibilities. Experienced in designing, securing, and operating highly available AWS platforms using multi-account and multi-region architecture, reusable Terraform infrastructure as code, enterprise CI/CD, containers, observability, and FinTech operational controls.
 
 Strong background in least-privilege IAM, secrets management, network controls, WAF, encryption, security scanning, automated compliance, HA/DR, incident response, root-cause analysis, cost optimization, mentoring, and continuous improvement. Actively expanding DevOps and cloud delivery practices with generative AI, GitHub Copilot, Claude, agentic AI workflows, and Model Context Protocol (MCP) concepts for secure, human-supervised engineering automation.
 
@@ -38,7 +36,7 @@ Strong background in least-privilege IAM, secrets management, network controls, 
 - Lead HA/DR readiness, incident response, root-cause analysis, and continuous improvement initiatives in close partnership with application, security, database, networking, and infrastructure teams.
 - Apply GitHub Copilot and Claude-assisted engineering approaches to accelerate infrastructure analysis, Python and Bash automation, CI/CD troubleshooting, technical documentation, and MCP-style tool-enabled workflows while preserving human review, least privilege, secrets protection, and auditability.
 
-### Principal DevOps Engineer — Rebel Foods
+### Principal DevOps Engineer — Rebel Foods (Formerly Faasos)
 **May 2018–Apr 2024**
 
 - Designed and operated highly available AWS platforms using multi-account and multi-region architectures, reducing operational variability and supporting growth across distributed services.
@@ -50,7 +48,7 @@ Strong background in least-privilege IAM, secrets management, network controls, 
 - Mentored DevOps and application engineers on AWS architecture, infrastructure as code, CI/CD, Kubernetes, operational support, and secure release practices.
 - Used scripting and automation in Python, Bash, and infrastructure tooling to reduce repetitive work and improve reliability across environments.
 
-### DevOps / Automation Engineer — Rebel Foods (formerly Faasos)
+### DevOps / Automation Engineer — Rebel Foods (Formerly Faasos)
 **Apr 2016–Apr 2018**
 
 - Built Jenkins CI/CD pipelines and automated Development, QA, and Production deployments using Ansible, Terraform, Bash, and environment-specific configuration patterns.
