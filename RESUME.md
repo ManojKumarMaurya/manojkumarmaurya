@@ -1,7 +1,5 @@
 # Manoj Maurya
 
-[mauryamanojkumar52@gmail.com](mailto:mauryamanojkumar52@gmail.com) +91 7039756989  [LinkedIn](https://www.linkedin.com/in/manojmauryak)  [GitHub](https://github.com/ManojKumarMaurya)
-
 ## Professional Summary
 
 DevOps engineering professional with 12+ years of experience progressing from system support and Linux engineering to DevOps, Principal DevOps, and architect-level responsibilities. Experienced in designing, securing, and operating highly available AWS platforms using multi-account and multi-region architecture, reusable Terraform infrastructure as code, enterprise CI/CD, containers, observability, and FinTech operational controls.
@@ -54,6 +52,10 @@ Strong background in least-privilege IAM, secrets management, network controls, 
 - Built Jenkins CI/CD pipelines and automated Development, QA, and Production deployments using Ansible, Terraform, Bash, and environment-specific configuration patterns.
 - Implemented Docker-based application deployments and supported AWS ECS environments for consistent application delivery.
 - Automated infrastructure tasks and operational workflows to reduce manual effort, deployment errors, and release lead time.
+- Managed application builds and release activities across development, QA, and production environments.
+- Standardized configuration and deployment processes using Ansible playbooks, reusable scripts, and environment-specific variables.
+- Supported AWS infrastructure, EC2 capacity, networking, storage, and service availability to improve platform stability.
+- Collaborated with development and QA teams to troubleshoot build failures, deployment issues, and production incidents.
 - Streamlined release, monitoring, and production support processes across application and infrastructure teams.
 - Participated in incident management and root-cause analysis, documenting findings and driving corrective actions and preventive automation.
 
@@ -62,6 +64,10 @@ Strong background in least-privilege IAM, secrets management, network controls, 
 
 - Managed Linux environments, application deployments, and build engineering activities for operational workloads.
 - Supported CI/CD, configuration management, Linux security, monitoring, backup processes, patching, OS hardening, availability, and HA operations.
+- Administered Linux servers, user accounts, file systems, services, cron jobs, and routine system maintenance.
+- Performed OS patching, package management, system updates, and security hardening for application and infrastructure servers.
+- Monitored system health and resolved OS, application, network, and performance issues as part of production support.
+- Maintained backup routines, log management, documentation, and operational checklists for repeatable administration.
 - Applied scripting and automation to improve operational repeatability and reduce repetitive administration work.
 
 ### Linux / Unix Support Engineer — Sysman Technologies
@@ -89,3 +95,7 @@ Strong background in least-privilege IAM, secrets management, network controls, 
 ## Education
 
 **Graduate — Dr. Ram Manohar Lohia Avadh University**
+
+## Social
+
+[Email](mailto:mauryamanojkumar52@gmail.com) · +91 7039756989 · [LinkedIn](https://www.linkedin.com/in/manojmauryak) · [GitHub](https://github.com/ManojKumarMaurya)
